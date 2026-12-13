@@ -33,5 +33,5 @@ Next
 
 finalCmd = finalCmd & """"
 
-sh.Run finalCmd, 1, True
+sh.Run finalCmd, 0, True
 Set sh = Nothing
